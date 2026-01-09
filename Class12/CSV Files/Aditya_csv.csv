@@ -1,0 +1,21 @@
+S.NO,Car,Price,Body,Mileage,Eng V,Eng Type,Registration,Year,Model,Drive
+1,Buick,3500,sedan,190,3.3,Petrol,Yes,1990,Century,Front
+2,Alfa Romeo,1800,hatch,185,1.7,Gas,Yes,1991,33,Front
+3,Aro,3600,crossover,43,1.4,Petrol,Yes,1992,10,Full
+4,Chrysler,0,vagon,198,NA,Petrol,Yes,2001,PT Cruiser,Front
+5,Changan,6028,crossover,101,NA,Other,Yes,2005,Ideal,NA
+6,Cadillac,20500,crossover,143,4.6,Petrol,Yes,2006,SRX,Full
+7,Audi,22500,other,71,3.6,Petrol,Yes,2007,Q7,Full
+8,Chevrolet,3250,sedan,200,1.6,Petrol,Yes,2007,Aveo,Front
+9,Dadi,4500,other,79,2.28,Petrol,Yes,2007,BDD,rear
+10,Acura,18500,crossover,85,3.7,Petrol,Yes,2008,MDX,Full
+11,Bentley,53500,sedan,108,6,Petrol,Yes,2008,Continental,Full
+12,Daewoo,4400,sedan,87,1.6,Petrol,Yes,2008,Lanos,Front
+13,Aston Martin,125000,sedan,12,6,Petrol,Yes,2011,Rapide,rear
+14,Dacia,6800,sedan,56,1.4,Petrol,Yes,2011,Logan,Front
+15,BMW,44800,sedan,63,4.4,Petrol,Yes,2012,750,rear
+16,BYD,6200,sedan,70,1.5,Petrol,Yes,2012,F3,Front
+17,Chery,5800,crossover,85,2,Petrol,Yes,2012,Tiggo,Front
+18,Citroen,12700,other,86,1.6,Petrol,Yes,2012,Grand C4 Picasso,Front
+19,Bogdan,5000,sedan,30,1.6,Petrol,Yes,2014,2110,Front
+20,Barkas,5500,van,80,NA,Petrol,Yes,2015,B1000,NA
